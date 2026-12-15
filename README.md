@@ -1,7 +1,5 @@
 # Motif Feedback
 
-![⟁](https://aesxarg.net/taste-as-system-sm.jpg)
-
 [![CI](https://github.com/operatorjen/motif_feedback/actions/workflows/ci.yml/badge.svg)](https://github.com/operatorjen/motif_feedback/actions/workflows/ci.yml)
 
 Motif Feedback is a local-first, single-user application for user-guided conversations with
